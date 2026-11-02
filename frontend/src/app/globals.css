@@ -34,9 +34,13 @@
   --color-graphite: #111111;
   --color-grid: rgba(0, 0, 0, 0.1);
 
-  --font-serif: var(--font-bodoni), "Bodoni Moda", serif;
+  --font-serif: var(--font-bodoni, "Bodoni Moda"), "Bodoni Moda", serif;
   --font-body: var(--font-space), "Space Grotesk", sans-serif;
   --font-mono: var(--font-mono), monospace;
+}
+
+:root {
+  --font-bodoni: "Bodoni Moda", serif;
 }
 
 /* ─── Base Reset ────────────────────────────────────────────────── */
